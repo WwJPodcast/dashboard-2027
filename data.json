@@ -67,6 +67,63 @@
    "note": "Gospel or guitar/folk"
   }
  ],
+ "tags": {
+  "bike": [
+   "Bike",
+   "#DCEEFF",
+   "#0B4F8A"
+  ],
+  "strength": [
+   "Strength",
+   "#FFE6D8",
+   "#8A3A0B"
+  ],
+  "bible": [
+   "Bible",
+   "#FFF2C7",
+   "#6E5300"
+  ],
+  "journal": [
+   "Journal",
+   "#DDF5E6",
+   "#1F6B3C"
+  ],
+  "affirm": [
+   "Affirm",
+   "#EFE3FF",
+   "#5B2E99"
+  ],
+  "blueprint": [
+   "Blueprint",
+   "#FFF2C7",
+   "#6E5300"
+  ],
+  "paul": [
+   "Paul",
+   "#DCEEFF",
+   "#0B4F8A"
+  ],
+  "dads": [
+   "Dad's book",
+   "#DDF5E6",
+   "#1F6B3C"
+  ],
+  "wwj": [
+   "WWJ",
+   "#FFE6D8",
+   "#8A3A0B"
+  ],
+  "house": [
+   "500 Year House",
+   "#ECEBE6",
+   "#45474C"
+  ],
+  "songs": [
+   "Songs",
+   "#EFE3FF",
+   "#5B2E99"
+  ]
+ },
  "recurring": [
   {
    "id": "sermon-prep",
