@@ -1,4 +1,4 @@
-# 2027 dashboard (private)
+# 2027 dashboard
 
 - `data.json`: goals, weekly habits, projects, day tasks, monthly goals and ticks. The task page and Claude both edit it.
 - `site/`: the task page. The live copy is in the public Marketing repo under `process/` (code only, no data); copy changes there.
