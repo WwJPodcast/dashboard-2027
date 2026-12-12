@@ -1,0 +1,413 @@
+{
+ "about": "Chad's 2027 dashboard. Goals, plans and ticks. Edited by the task page and by Claude.",
+ "timezone": "America/Chicago",
+ "habits": [
+  {
+   "key": "bike",
+   "name": "Bike",
+   "goal": 3
+  },
+  {
+   "key": "strength",
+   "name": "Strength",
+   "goal": 3
+  },
+  {
+   "key": "bible",
+   "name": "Bible",
+   "goal": 5
+  },
+  {
+   "key": "journal",
+   "name": "Journal",
+   "goal": 5
+  },
+  {
+   "key": "affirm",
+   "name": "Affirmations",
+   "goal": 5
+  }
+ ],
+ "projects": [
+  {
+   "key": "blueprint",
+   "name": "Blueprint",
+   "base": 0,
+   "total": 60,
+   "unit": "spreads"
+  },
+  {
+   "key": "paul",
+   "name": "Walking with Paul",
+   "base": 0,
+   "total": 13,
+   "unit": "letters placed"
+  },
+  {
+   "key": "dads",
+   "name": "Dad's book",
+   "base": 0,
+   "total": 3,
+   "unit": "steps",
+   "status": "Waiting on Dad"
+  },
+  {
+   "key": "wwj",
+   "name": "Walking with Jesus",
+   "base": 0,
+   "total": 52,
+   "unit": "weeks"
+  },
+  {
+   "key": "songs",
+   "name": "Songs",
+   "base": 0,
+   "total": 12,
+   "unit": "written",
+   "note": "Gospel or guitar/folk"
+  }
+ ],
+ "recurring": [
+  {
+   "id": "sermon-prep",
+   "text": "Sermon prep",
+   "rule": "weekdays-before-first-sunday",
+   "note": "For the first Sunday of the month. Details talked through each month."
+  }
+ ],
+ "template": {
+  "sun": [
+   {
+    "id": "church",
+    "text": "Church"
+   },
+   {
+    "id": "plan",
+    "text": "Plan the week"
+   }
+  ],
+  "mon": [
+   {
+    "id": "bike",
+    "text": "Bike / sauna",
+    "habit": "bike"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   }
+  ],
+  "tue": [
+   {
+    "id": "qd",
+    "text": "Q&D / sauna",
+    "habit": "strength"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   }
+  ],
+  "wed": [
+   {
+    "id": "n4x4",
+    "text": "N4x4 / sauna",
+    "habit": "bike"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   }
+  ],
+  "thu": [
+   {
+    "id": "th",
+    "text": "TH / sauna",
+    "habit": "strength"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   }
+  ],
+  "fri": [
+   {
+    "id": "bike",
+    "text": "Bike / sauna",
+    "habit": "bike"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   }
+  ],
+  "sat": [
+   {
+    "id": "qd",
+    "text": "Q&D / sauna",
+    "habit": "strength"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   }
+  ]
+ },
+ "days": {
+  "2026-12-06": [
+   {
+    "text": "Church",
+    "id": "s1"
+   },
+   {
+    "text": "Plan the week",
+    "id": "s2"
+   },
+   {
+    "text": "Grocery run",
+    "id": "s3"
+   }
+  ],
+  "2026-12-07": [
+   {
+    "text": "Bike / sauna",
+    "habit": "bike",
+    "id": "m1"
+   },
+   {
+    "text": "Bible listening",
+    "habit": "bible",
+    "id": "m2"
+   },
+   {
+    "text": "Journal",
+    "habit": "journal",
+    "id": "m3"
+   },
+   {
+    "text": "Affirmations",
+    "habit": "affirm",
+    "id": "m4"
+   },
+   {
+    "text": "Draft one Blueprint spread",
+    "project": "blueprint",
+    "adds": 1,
+    "id": "m5"
+   }
+  ],
+  "2026-12-08": [
+   {
+    "text": "Q&D / sauna",
+    "habit": "strength",
+    "id": "t1"
+   },
+   {
+    "text": "Bible listening",
+    "habit": "bible",
+    "id": "t2"
+   },
+   {
+    "text": "Journal",
+    "habit": "journal",
+    "id": "t3"
+   },
+   {
+    "text": "Affirmations",
+    "habit": "affirm",
+    "id": "t4"
+   },
+   {
+    "text": "Place one letter of Paul",
+    "project": "paul",
+    "adds": 1,
+    "id": "t5"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "text": "N4x4 / sauna",
+    "habit": "bike",
+    "id": "w1"
+   },
+   {
+    "text": "Bible listening",
+    "habit": "bible",
+    "id": "w2"
+   },
+   {
+    "text": "Affirmations",
+    "habit": "affirm",
+    "id": "w3"
+   },
+   {
+    "text": "Prepare lessons for Sunday",
+    "kids": [
+     {
+      "id": "w4a",
+      "text": "Read the passage"
+     },
+     {
+      "id": "w4b",
+      "text": "Outline"
+     }
+    ],
+    "id": "w4"
+   }
+  ],
+  "2026-12-10": [
+   {
+    "text": "TH / sauna",
+    "habit": "strength",
+    "id": "h1"
+   },
+   {
+    "text": "Bible listening",
+    "habit": "bible",
+    "id": "h2"
+   },
+   {
+    "text": "Journal",
+    "habit": "journal",
+    "id": "h3"
+   },
+   {
+    "text": "Review lessons for Sunday",
+    "id": "h4"
+   }
+  ],
+  "2026-12-11": [
+   {
+    "text": "Bike / sauna",
+    "habit": "bike",
+    "id": "f1"
+   },
+   {
+    "text": "Bible listening",
+    "habit": "bible",
+    "id": "f2"
+   },
+   {
+    "text": "Journal",
+    "habit": "journal",
+    "id": "f3"
+   },
+   {
+    "text": "Affirmations",
+    "habit": "affirm",
+    "id": "f4"
+   },
+   {
+    "text": "Approve next week's posts",
+    "project": "wwj",
+    "id": "f5"
+   }
+  ],
+  "2026-12-12": [
+   {
+    "text": "Q&D / sauna",
+    "habit": "strength",
+    "id": "a1"
+   },
+   {
+    "text": "Journal",
+    "habit": "journal",
+    "id": "a2"
+   },
+   {
+    "text": "Affirmations",
+    "habit": "affirm",
+    "id": "a3"
+   },
+   {
+    "text": "Write one song verse",
+    "project": "songs",
+    "adds": 1,
+    "id": "a4"
+   },
+   {
+    "text": "15-minute dictation",
+    "project": "house",
+    "id": "a5"
+   }
+  ]
+ },
+ "months": {
+  "2026-12": {
+   "goals": [
+    {
+     "id": "g1",
+     "text": "Finish Coffman NT listening"
+    },
+    {
+     "id": "g2",
+     "text": "Set January goals"
+    },
+    {
+     "id": "g3",
+     "text": "Pick the first song for 2027",
+     "project": "songs"
+    },
+    {
+     "id": "g4",
+     "text": "Test this dashboard for a week"
+    }
+   ]
+  },
+  "2027-01": {
+   "goals": []
+  }
+ },
+ "done": {}
+}
