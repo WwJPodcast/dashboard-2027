@@ -5,7 +5,10 @@ on:
     branches: [main]
     paths: ['data.json', 'site/**', 'render/**', '.github/workflows/lock.yml']
   schedule:
-    - cron: '0 10 * * *'   # 4 AM Central (5 AM during daylight time)
+    # GitHub can delay or skip a scheduled run, so draw the new day three times.
+    - cron: '7 6 * * *'    # just after midnight Central (1 AM during daylight time)
+    - cron: '17 9 * * *'   # about 3:15 AM Central
+    - cron: '37 10 * * *'  # about 4:35 AM Central, before the 5 AM Shortcut
   workflow_dispatch:
 
 permissions:
