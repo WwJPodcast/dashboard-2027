@@ -130,6 +130,11 @@
    "Sauna",
    "#FFEBD6",
    "#8A4A0B"
+  ],
+  "sermon": [
+   "Sermon",
+   "#E3ECFF",
+   "#2A4B8C"
   ]
  },
  "recurring": [
@@ -137,7 +142,8 @@
    "id": "sermon-prep",
    "text": "Sermon prep",
    "rule": "weekdays-before-first-sunday",
-   "note": "For the first Sunday of the month. Details talked through each month."
+   "note": "For the first Sunday of the month. Details talked through each month.",
+   "project": "sermon"
   }
  ],
  "template": {
