@@ -26,6 +26,11 @@
    "key": "affirm",
    "name": "Affirmations",
    "goal": 5
+  },
+  {
+   "key": "dads",
+   "name": "Dad's book",
+   "goal": 5
   }
  ],
  "projects": [
@@ -42,21 +47,6 @@
    "base": 0,
    "total": 13,
    "unit": "letters placed"
-  },
-  {
-   "key": "dads",
-   "name": "Dad's book",
-   "base": 0,
-   "total": 3,
-   "unit": "steps",
-   "status": "Waiting on Dad"
-  },
-  {
-   "key": "wwj",
-   "name": "Walking with Jesus",
-   "base": 0,
-   "total": 52,
-   "unit": "weeks"
   },
   {
    "key": "songs",
@@ -163,6 +153,11 @@
     "id": "affirm",
     "text": "Affirmations",
     "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
    }
   ],
   "tue": [
@@ -185,6 +180,11 @@
     "id": "affirm",
     "text": "Affirmations",
     "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
    }
   ],
   "wed": [
@@ -202,6 +202,11 @@
     "id": "affirm",
     "text": "Affirmations",
     "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
    }
   ],
   "thu": [
@@ -219,6 +224,11 @@
     "id": "journal",
     "text": "Journal",
     "habit": "journal"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
    }
   ],
   "fri": [
@@ -241,6 +251,11 @@
     "id": "affirm",
     "text": "Affirmations",
     "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
    }
   ],
   "sat": [
