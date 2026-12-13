@@ -453,6 +453,21 @@
     "project": "house",
     "id": "a5"
    }
+  ],
+  "2026-12-13": [
+   {
+    "id": "church",
+    "text": "Church"
+   },
+   {
+    "id": "plan",
+    "text": "Plan the week"
+   },
+   {
+    "id": "umxl6w1nj",
+    "text": "PRN",
+    "added": true
+   }
   ]
  },
  "months": {
