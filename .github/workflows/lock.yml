@@ -14,9 +14,10 @@ on:
 permissions:
   contents: write
 
+# Runs wait their turn instead of cancelling each other, so a half-saved picture can't win.
 concurrency:
   group: lock
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   draw:
@@ -28,13 +29,19 @@ jobs:
           node-version: '22'
       - name: Install the screenshot helper
         run: npm install --no-save --no-package-lock puppeteer-core@23
-      - name: Draw the picture
-        run: node render/lock.js
-      - name: Save it
+      - name: Draw the picture from the newest data and save it
         run: |
           git config user.name "dashboard-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add lock.png
-          if git diff --cached --quiet; then echo "No change"; exit 0; fi
-          git commit -m "Lock Screen picture"
-          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+          for i in 1 2 3 4 5; do
+            # Start from the newest commit each try, so ticks saved while this ran are drawn too.
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            node render/lock.js
+            git add lock.png
+            if git diff --cached --quiet; then echo "Picture already current"; exit 0; fi
+            git commit -q -m "Lock Screen picture"
+            if git push -q origin HEAD:main; then echo "Saved"; exit 0; fi
+            sleep 5
+          done
+          echo "Could not save the picture"; exit 1
