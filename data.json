@@ -3,34 +3,47 @@
  "timezone": "America/Chicago",
  "habits": [
   {
-   "key": "bike",
-   "name": "Bike",
-   "goal": 3
-  },
-  {
-   "key": "strength",
-   "name": "Strength",
-   "goal": 3
-  },
-  {
    "key": "bible",
    "name": "Bible",
-   "goal": 5
+   "goal": 5,
+   "color": "#FFC93C"
   },
   {
    "key": "journal",
    "name": "Journal",
-   "goal": 5
+   "goal": 5,
+   "color": "#8BE36A"
   },
   {
    "key": "affirm",
    "name": "Affirmations",
-   "goal": 5
+   "goal": 5,
+   "color": "#B58CFF"
+  },
+  {
+   "key": "bike",
+   "name": "Bike",
+   "goal": 3,
+   "color": "#3DD6D0"
+  },
+  {
+   "key": "strength",
+   "name": "Strength",
+   "goal": 3,
+   "color": "#FF6B5A"
+  },
+  {
+   "key": "sauna",
+   "name": "Sauna",
+   "goal": 6,
+   "color": "#FF9F43"
   },
   {
    "key": "dads",
    "name": "Dad's book",
-   "goal": 5
+   "goal": 5,
+   "color": "#5AA9FF",
+   "place": "bottom"
   }
  ],
  "projects": [
@@ -112,6 +125,11 @@
    "Songs",
    "#EFE3FF",
    "#5B2E99"
+  ],
+  "sauna": [
+   "Sauna",
+   "#FFEBD6",
+   "#8A4A0B"
   ]
  },
  "recurring": [
@@ -136,8 +154,13 @@
   "mon": [
    {
     "id": "bike",
-    "text": "Bike / sauna",
+    "text": "Bike",
     "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
    },
    {
     "id": "bible",
@@ -163,8 +186,13 @@
   "tue": [
    {
     "id": "qd",
-    "text": "Q&D / sauna",
+    "text": "Q&D",
     "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
    },
    {
     "id": "bible",
@@ -190,8 +218,13 @@
   "wed": [
    {
     "id": "n4x4",
-    "text": "N4x4 / sauna",
+    "text": "N4x4",
     "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
    },
    {
     "id": "bible",
@@ -212,8 +245,13 @@
   "thu": [
    {
     "id": "th",
-    "text": "TH / sauna",
+    "text": "TH",
     "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
    },
    {
     "id": "bible",
@@ -234,8 +272,13 @@
   "fri": [
    {
     "id": "bike",
-    "text": "Bike / sauna",
+    "text": "Bike",
     "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
    },
    {
     "id": "bible",
@@ -261,8 +304,13 @@
   "sat": [
    {
     "id": "qd",
-    "text": "Q&D / sauna",
+    "text": "Q&D",
     "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
    },
    {
     "id": "journal",
