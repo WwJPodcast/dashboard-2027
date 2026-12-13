@@ -8,6 +8,15 @@ const root = path.join(__dirname, '..');
 const data = JSON.parse(fs.readFileSync(path.join(root, 'data.json'), 'utf8'));
 data.done = data.done || {};
 const day = process.argv[2] || Dash.todayIn(data.timezone || 'America/Chicago');
+const STATUS_URL = 'https://raw.githubusercontent.com/WwJPodcast/Marketing/main/status.json';
+
+(async () => {
+// WWJ pipeline items count in the Today row on their due day, as on the page.
+try {
+  const r = await fetch(STATUS_URL + '?t=' + Date.now());
+  if (r.ok) { const S = await r.json(); Dash.setPipeline(S, Dash.todayIn(data.timezone || 'America/Chicago')); console.log('Pipeline items: ' + (S.needs_you || []).length); }
+  else console.log('status.json not read (' + r.status + ')');
+} catch (e) { console.log('status.json not read: ' + e.message); }
 const st = Dash.weekStats(data, day);
 
 // The dashboard sits under the clock (288 pt from the top, clear of the large clock) and above the flashlight and camera buttons.
@@ -18,9 +27,8 @@ const html = '<!DOCTYPE html><html><head><meta charset="utf-8">' +
 const out = path.join(root, 'build');
 fs.mkdirSync(out, { recursive: true });
 fs.writeFileSync(path.join(out, 'lock.html'), html);
-console.log('Week ' + st.week + ': ' + st.habits.map((h) => h.key + ' ' + h.done + '/' + h.goal).join(', '));
+console.log('Today ' + st.today.done + '/' + st.today.total + '. Week ' + st.week + ': ' + st.habits.map((h) => h.key + ' ' + h.done + '/' + h.goal).join(', '));
 
-(async () => {
   let puppeteer;
   try { puppeteer = require('puppeteer-core'); } catch (e) { console.log('puppeteer-core not installed; wrote build/lock.html only'); return; }
   const browser = await puppeteer.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome', args: ['--no-sandbox'] });
