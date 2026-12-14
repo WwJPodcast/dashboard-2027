@@ -42,7 +42,7 @@
    "key": "supps",
    "name": "Supplements",
    "goal": 14,
-   "color": "#FF7EB6",
+   "color": "#D9B98C",
    "style": "split"
   },
   {
@@ -66,7 +66,8 @@
    "name": "Walking with Paul",
    "base": 0,
    "total": 13,
-   "unit": "letters placed"
+   "unit": "letters placed",
+   "color": "#E63B2E"
   },
   {
    "key": "songs",
@@ -110,8 +111,8 @@
   ],
   "paul": [
    "Paul",
-   "#DCEEFF",
-   "#0B4F8A"
+   "#FDE0DD",
+   "#8E1F17"
   ],
   "dads": [
    "Dad's book",
@@ -145,8 +146,8 @@
   ],
   "supps": [
    "Supplements",
-   "#FFE3EF",
-   "#8A1F52"
+   "#F3E8D6",
+   "#6B4E22"
   ]
  },
  "recurring": [
