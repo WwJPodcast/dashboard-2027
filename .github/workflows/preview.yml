@@ -1,0 +1,17 @@
+name: Reward previews
+on:
+  push:
+    branches: [reward-previews]
+    paths: [site/rewards.js, preview/shots.js]
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: npm install --no-save --no-package-lock puppeteer-core@23
+      - run: |
+          node preview/shots.js
+          git config user.name "dashboard-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add preview/*.png; git commit -q -m "Reward preview shots"; git push -q origin HEAD:reward-previews
