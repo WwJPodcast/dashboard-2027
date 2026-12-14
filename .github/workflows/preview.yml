@@ -3,6 +3,8 @@ on:
   push:
     branches: [reward-previews]
     paths: [site/rewards.js, preview/shots.js]
+permissions:
+  contents: write
 jobs:
   shots:
     runs-on: ubuntu-latest
