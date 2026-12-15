@@ -22,7 +22,7 @@ const st = Dash.weekStats(data, day);
 // The dashboard sits under the clock (303 pt from the top, clear of the large clock) and above the flashlight and camera buttons.
 const html = '<!DOCTYPE html><html><head><meta charset="utf-8">' +
   '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">' +
-  '<style>html,body{margin:0;width:393px;height:852px;background:#141414;overflow:hidden}#d{position:absolute;top:303px;left:0}</style>' +
+  '<style>html,body{margin:0;width:393px;height:852px;background:#141414;overflow:hidden}#d{position:absolute;top:296px;left:0}</style>' +
   '</head><body><div id="d">' + Dash.blocksHTML(st) + '</div></body></html>';
 const out = path.join(root, 'build');
 fs.mkdirSync(out, { recursive: true });
