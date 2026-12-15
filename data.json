@@ -49,8 +49,7 @@
    "key": "dads",
    "name": "Dad's book",
    "goal": 5,
-   "color": "#5AA9FF",
-   "place": "after-today"
+   "color": "#5AA9FF"
   }
  ],
  "projects": [
