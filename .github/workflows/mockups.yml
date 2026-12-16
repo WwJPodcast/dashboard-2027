@@ -1,0 +1,19 @@
+name: Today mockups
+on:
+  push:
+    branches: [today-mockups]
+    paths: [site/dash.js, mockup/shots.js]
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: npm install --no-save --no-package-lock puppeteer-core@23
+      - run: |
+          node mockup/shots.js 2026-12-16
+          git config user.name "dashboard-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mockup/*.png; git commit -q -m "Today mockup shots"; git push -q origin HEAD:today-mockups
