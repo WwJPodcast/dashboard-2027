@@ -796,9 +796,8 @@
    },
    {
     "id": "x16a",
-    "text": "Place one letter of Paul",
-    "project": "paul",
-    "adds": 1
+    "text": "Review the scripture splits for episodes 1 to 8",
+    "project": "paul"
    },
    {
     "id": "suppam",
@@ -841,9 +840,8 @@
    },
    {
     "id": "x17a",
-    "text": "Place one letter of Paul",
-    "project": "paul",
-    "adds": 1
+    "text": "Decide the commentary rule and the narration cap",
+    "project": "paul"
    },
    {
     "id": "suppam",
@@ -977,6 +975,578 @@
     "text": "Supplements PM",
     "habit": "supps",
     "half": "pm"
+   }
+  ],
+  "2026-12-23": [
+   {
+    "id": "n4x4",
+    "text": "N4x4",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp1",
+    "text": "List the historical context each episode needs",
+    "project": "paul"
+   }
+  ],
+  "2026-12-24": [
+   {
+    "id": "th",
+    "text": "TH",
+    "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp2",
+    "text": "Build the “who Paul is” profile",
+    "project": "paul"
+   }
+  ],
+  "2026-12-30": [
+   {
+    "id": "n4x4",
+    "text": "N4x4",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp3",
+    "text": "Decide which episode introduces each companion",
+    "project": "paul"
+   }
+  ],
+  "2026-12-31": [
+   {
+    "id": "th",
+    "text": "TH",
+    "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp4",
+    "text": "Settle whether “It Is Well” opens the series",
+    "project": "paul"
+   }
+  ],
+  "2027-01-06": [
+   {
+    "id": "n4x4",
+    "text": "N4x4",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp5",
+    "text": "Pick the Paul voice and confirm Luke’s voice",
+    "project": "paul"
+   }
+  ],
+  "2027-01-07": [
+   {
+    "id": "th",
+    "text": "TH",
+    "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp6",
+    "text": "Write the pilot script for the conversion episode",
+    "project": "paul"
+   }
+  ],
+  "2027-01-13": [
+   {
+    "id": "n4x4",
+    "text": "N4x4",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp7",
+    "text": "Script episode 2",
+    "project": "paul"
+   }
+  ],
+  "2027-01-14": [
+   {
+    "id": "th",
+    "text": "TH",
+    "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp8",
+    "text": "Script episode 3",
+    "project": "paul"
+   }
+  ],
+  "2027-01-20": [
+   {
+    "id": "n4x4",
+    "text": "N4x4",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp9",
+    "text": "Script episode 4",
+    "project": "paul"
+   }
+  ],
+  "2027-01-21": [
+   {
+    "id": "th",
+    "text": "TH",
+    "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp10",
+    "text": "Script episode 5",
+    "project": "paul"
+   }
+  ],
+  "2027-01-27": [
+   {
+    "id": "n4x4",
+    "text": "N4x4",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp11",
+    "text": "Script episode 6",
+    "project": "paul"
+   }
+  ],
+  "2027-01-28": [
+   {
+    "id": "th",
+    "text": "TH",
+    "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp12",
+    "text": "Script episode 7",
+    "project": "paul"
+   }
+  ],
+  "2027-02-03": [
+   {
+    "id": "n4x4",
+    "text": "N4x4",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "wp13",
+    "text": "Script episode 8",
+    "project": "paul"
    }
   ]
  },
