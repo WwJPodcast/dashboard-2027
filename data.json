@@ -35,7 +35,7 @@
   {
    "key": "sauna",
    "name": "Sauna",
-   "goal": 6,
+   "goal": 4,
    "color": "#FF9F43"
   },
   {
@@ -817,11 +817,6 @@
     "id": "th",
     "text": "TH",
     "habit": "strength"
-   },
-   {
-    "id": "sauna",
-    "text": "Sauna",
-    "habit": "sauna"
    },
    {
     "id": "bible",
