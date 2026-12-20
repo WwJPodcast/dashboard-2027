@@ -960,6 +960,16 @@
     "text": "Plan the week"
    },
    {
+    "id": "x20a",
+    "text": "Bike",
+    "habit": "bike"
+   },
+   {
+    "id": "x20b",
+    "text": "Strength",
+    "habit": "strength"
+   },
+   {
     "id": "suppam",
     "text": "Supplements AM",
     "habit": "supps",
@@ -1009,19 +1019,9 @@
     "text": "Supplements PM",
     "habit": "supps",
     "half": "pm"
-   },
-   {
-    "id": "wp1",
-    "text": "List the historical context each episode needs",
-    "project": "paul"
    }
   ],
   "2026-12-24": [
-   {
-    "id": "th",
-    "text": "TH",
-    "habit": "strength"
-   },
    {
     "id": "sauna",
     "text": "Sauna",
@@ -1053,11 +1053,6 @@
     "text": "Supplements PM",
     "habit": "supps",
     "half": "pm"
-   },
-   {
-    "id": "wp2",
-    "text": "Build the “who Paul is” profile",
-    "project": "paul"
    }
   ],
   "2026-12-30": [
@@ -1542,6 +1537,133 @@
     "id": "wp13",
     "text": "Script episode 8",
     "project": "paul"
+   }
+  ],
+  "2026-12-22": [
+   {
+    "id": "qd",
+    "text": "Q&D",
+    "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "x22a",
+    "text": "Develop the next two sermons",
+    "project": "sermon"
+   },
+   {
+    "id": "x22b",
+    "text": "Add promo stream posts through 1/8, try a new style or two",
+    "project": "wwj"
+   },
+   {
+    "id": "x22c",
+    "text": "Approve the 2 promos for 12/26",
+    "project": "wwj"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2026-12-25": [
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2026-12-26": [
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
    }
   ]
  },
