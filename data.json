@@ -1665,6 +1665,55 @@
     "habit": "supps",
     "half": "pm"
    }
+  ],
+  "2026-12-21": [
+   {
+    "id": "bike",
+    "text": "Bike",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   },
+   {
+    "id": "umxxagjma",
+    "text": "Jones Christmas",
+    "added": true
+   }
   ]
  },
  "months": {
