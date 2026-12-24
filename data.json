@@ -1709,6 +1709,33 @@
     "text": "Jones Christmas",
     "added": true
    }
+  ],
+  "2026-12-27": [
+   {
+    "id": "church",
+    "text": "Church"
+   },
+   {
+    "id": "plan",
+    "text": "Plan the week"
+   },
+   {
+    "id": "x27a",
+    "text": "Renew GitHub token (Claude Cowork) before it expires Dec 31",
+    "project": "wwj"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
   ]
  },
  "months": {
