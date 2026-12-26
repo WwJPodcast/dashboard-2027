@@ -1856,7 +1856,8 @@
   "2026-12-25:suppam": true,
   "2026-12-25:supppm": true,
   "2026-12-26:journal": true,
-  "2026-12-26:affirm": true
+  "2026-12-26:affirm": true,
+  "2026-12-26:suppam": true
  },
  "skip": {
   "2026-12-26:sauna": true
