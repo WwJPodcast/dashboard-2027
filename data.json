@@ -1858,7 +1858,8 @@
   "2026-12-26:journal": true,
   "2026-12-26:affirm": true,
   "2026-12-26:suppam": true,
-  "2026-12-27:church": true
+  "2026-12-27:church": true,
+  "2026-12-27:suppam": true
  },
  "skip": {
   "2026-12-26:sauna": true
