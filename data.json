@@ -2041,7 +2041,8 @@
   "2026-12-27:supppm": true,
   "2026-12-28:bike": true,
   "2026-12-28:sauna": true,
-  "2026-12-28:suppam": true
+  "2026-12-28:suppam": true,
+  "2026-12-28:x28a": true
  },
  "skip": {
   "2026-12-26:sauna": true
