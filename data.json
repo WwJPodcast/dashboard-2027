@@ -1077,6 +1077,20 @@
     "habit": "dads"
    },
    {
+    "id": "x30a",
+    "text": "Finish Coffman NT listening (done today)"
+   },
+   {
+    "id": "x30b",
+    "text": "Pick Nature + Nature-Hear verses 1/11-15",
+    "project": "wwj"
+   },
+   {
+    "id": "x30c",
+    "text": "Leave laptop on and awake",
+    "project": "wwj"
+   },
+   {
     "id": "suppam",
     "text": "Supplements AM",
     "habit": "supps",
@@ -1096,16 +1110,6 @@
   ],
   "2026-12-31": [
    {
-    "id": "th",
-    "text": "TH",
-    "habit": "strength"
-   },
-   {
-    "id": "sauna",
-    "text": "Sauna",
-    "habit": "sauna"
-   },
-   {
     "id": "bible",
     "text": "Bible listening",
     "habit": "bible"
@@ -1116,9 +1120,9 @@
     "habit": "journal"
    },
    {
-    "id": "dads",
-    "text": "Dad's book session",
-    "habit": "dads"
+    "id": "x31a",
+    "text": "Rehearse lesson 1",
+    "project": "sermon"
    },
    {
     "id": "suppam",
@@ -1723,6 +1727,172 @@
     "id": "x27a",
     "text": "Renew GitHub token (Claude Cowork) before it expires Dec 31",
     "project": "wwj"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2026-12-28": [
+   {
+    "id": "bike",
+    "text": "Bike",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "x28a",
+    "text": "Finish sleep video 1"
+   },
+   {
+    "id": "x28b",
+    "text": "Finish Coffman NT listening"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2026-12-29": [
+   {
+    "id": "qd",
+    "text": "Q&D",
+    "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "x29a",
+    "text": "Create Purposeful ASMR Gmail + sleep channel"
+   },
+   {
+    "id": "x29b",
+    "text": "Coffman NT listening"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2027-01-01": [
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "x01a",
+    "text": "Set January goals"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "x02a",
+    "text": "Rehearse lesson 2",
+    "project": "sermon"
    },
    {
     "id": "suppam",
