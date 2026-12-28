@@ -2030,7 +2030,8 @@
   "2026-12-26:suppam": true,
   "2026-12-27:church": true,
   "2026-12-27:suppam": true,
-  "2026-12-27:x27a": true
+  "2026-12-27:x27a": true,
+  "2026-12-27:plan": true
  },
  "skip": {
   "2026-12-26:sauna": true
