@@ -2047,7 +2047,8 @@
   "2026-12-28:bible": true,
   "2026-12-28:dads": true,
   "2026-12-28:supppm": true,
-  "2026-12-28:journal": true
+  "2026-12-28:journal": true,
+  "2026-12-28:affirm": true
  },
  "skip": {
   "2026-12-26:sauna": true,
