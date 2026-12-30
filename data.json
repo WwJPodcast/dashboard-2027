@@ -2053,7 +2053,8 @@
   "2026-12-29:suppam": true,
   "2026-12-29:bible": true,
   "2026-12-29:qd": true,
-  "2026-12-30:x30a": true
+  "2026-12-30:x30a": true,
+  "2026-12-30:suppam": true
  },
  "skip": {
   "2026-12-26:sauna": true,
