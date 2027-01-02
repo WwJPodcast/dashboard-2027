@@ -1914,6 +1914,11 @@
     "project": "sermon"
    },
    {
+    "id": "umyekgepq",
+    "text": "Wash clothes",
+    "added": true
+   },
+   {
     "id": "umyekgohv",
     "text": "Sermon prep",
     "added": true
@@ -1923,11 +1928,6 @@
     "text": "Supplements AM",
     "habit": "supps",
     "half": "am"
-   },
-   {
-    "id": "umyekgepq",
-    "text": "Wash clothes",
-    "added": true
    },
    {
     "id": "umyehxsrs",
