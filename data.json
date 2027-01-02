@@ -1915,15 +1915,15 @@
     "half": "am"
    },
    {
+    "id": "umyekgohv",
+    "text": "Sermon prep",
+    "added": true
+   },
+   {
     "id": "supppm",
     "text": "Supplements PM",
     "habit": "supps",
     "half": "pm"
-   },
-   {
-    "id": "umyekgohv",
-    "text": "Sermon prep",
-    "added": true
    },
    {
     "id": "umyehxsrs",
