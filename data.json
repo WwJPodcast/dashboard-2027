@@ -1904,6 +1904,11 @@
     "habit": "journal"
    },
    {
+    "id": "umyekgepq",
+    "text": "Wash clothes",
+    "added": true
+   },
+   {
     "id": "affirm",
     "text": "Affirmations",
     "habit": "affirm"
@@ -1912,11 +1917,6 @@
     "id": "x02a",
     "text": "Rehearse lesson 2",
     "project": "sermon"
-   },
-   {
-    "id": "umyekgepq",
-    "text": "Wash clothes",
-    "added": true
    },
    {
     "id": "umyekgohv",
