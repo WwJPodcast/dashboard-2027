@@ -1935,12 +1935,6 @@
     "added": true
    },
    {
-    "id": "suppam",
-    "text": "Supplements AM",
-    "habit": "supps",
-    "half": "am"
-   },
-   {
     "id": "umyekfn0n",
     "text": "Measure deck and take pics",
     "added": true
@@ -1949,6 +1943,12 @@
     "id": "umyekfvhg",
     "text": "Take down Christmas tree",
     "added": true
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
    },
    {
     "id": "umyekg8ye",
