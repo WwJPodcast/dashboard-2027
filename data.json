@@ -1899,14 +1899,14 @@
     "habit": "journal"
    },
    {
-    "id": "affirm",
-    "text": "Affirmations",
-    "habit": "affirm"
-   },
-   {
     "id": "umyekf939",
     "text": "Take down village",
     "added": true
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
    },
    {
     "id": "x02a",
