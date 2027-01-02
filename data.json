@@ -1904,6 +1904,11 @@
     "habit": "affirm"
    },
    {
+    "id": "umyekf939",
+    "text": "Take down village",
+    "added": true
+   },
+   {
     "id": "x02a",
     "text": "Rehearse lesson 2",
     "project": "sermon"
@@ -1911,11 +1916,6 @@
    {
     "id": "umyekgohv",
     "text": "Sermon prep",
-    "added": true
-   },
-   {
-    "id": "umyekf939",
-    "text": "Take down village",
     "added": true
    },
    {
