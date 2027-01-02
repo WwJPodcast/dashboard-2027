@@ -2300,7 +2300,8 @@
   "2027-01-01:journal": true,
   "2027-01-01:affirm": true,
   "2027-01-01:suppam": true,
-  "2027-01-01:sermon-prep": true
+  "2027-01-01:sermon-prep": true,
+  "2027-01-01:x01a": true
  },
  "skip": {
   "2026-12-26:sauna": true,
