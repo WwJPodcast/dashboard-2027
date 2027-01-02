@@ -1899,14 +1899,14 @@
     "added": true
    },
    {
-    "id": "journal",
-    "text": "Journal",
-    "habit": "journal"
-   },
-   {
     "id": "umyekgepq",
     "text": "Wash clothes",
     "added": true
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
    },
    {
     "id": "affirm",
