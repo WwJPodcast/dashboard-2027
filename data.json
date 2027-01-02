@@ -1169,6 +1169,10 @@
     "habit": "dads"
    },
    {
+    "id": "x06a",
+    "text": "Measure deck spot, check permit"
+   },
+   {
     "id": "suppam",
     "text": "Supplements AM",
     "habit": "supps",
@@ -1211,6 +1215,11 @@
     "id": "dads",
     "text": "Dad's book session",
     "habit": "dads"
+   },
+   {
+    "id": "x07a",
+    "text": "Mark up Life Builder sample",
+    "project": "blueprint"
    },
    {
     "id": "suppam",
@@ -1898,6 +1907,234 @@
     "id": "x02a",
     "text": "Rehearse lesson 2",
     "project": "sermon"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2027-01-04": [
+   {
+    "id": "bike",
+    "text": "Bike",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "x04a",
+    "text": "Pick Nature-Hear verses for 1/11-22",
+    "project": "wwj"
+   },
+   {
+    "id": "x04b",
+    "text": "Keybow shortcuts (AHK file)"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2027-01-05": [
+   {
+    "id": "qd",
+    "text": "Q&D",
+    "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "x05a",
+    "text": "Sleep video 2"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2027-01-08": [
+   {
+    "id": "bike",
+    "text": "Bike",
+    "habit": "bike"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "bible",
+    "text": "Bible listening",
+    "habit": "bible"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "x08a",
+    "text": "Review 9 nature cards",
+    "project": "wwj"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2027-01-09": [
+   {
+    "id": "qd",
+    "text": "Q&D",
+    "habit": "strength"
+   },
+   {
+    "id": "sauna",
+    "text": "Sauna",
+    "habit": "sauna"
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
+   },
+   {
+    "id": "affirm",
+    "text": "Affirmations",
+    "habit": "affirm"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "x09a",
+    "text": "Deck design and materials"
+   },
+   {
+    "id": "x09b",
+    "text": "Tire size for Michele's car"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
+   },
+   {
+    "id": "supppm",
+    "text": "Supplements PM",
+    "habit": "supps",
+    "half": "pm"
+   }
+  ],
+  "2027-01-10": [
+   {
+    "id": "church",
+    "text": "Church"
+   },
+   {
+    "id": "plan",
+    "text": "Plan the week"
+   },
+   {
+    "id": "dads",
+    "text": "Dad's book session",
+    "habit": "dads"
+   },
+   {
+    "id": "x10a",
+    "text": "Set up sleep channel"
    },
    {
     "id": "suppam",
