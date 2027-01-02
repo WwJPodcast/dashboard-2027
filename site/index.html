@@ -55,6 +55,8 @@ select{flex:1;font:16px Inter,system-ui,sans-serif;padding:11px 10px;border:1px 
 .skip{flex:none;min-height:32px;padding:0 8px;border:0;background:none;color:#8A8D93;font:600 12px Inter,system-ui,sans-serif;cursor:pointer;border-radius:8px}
 .row.skipped .txt{text-decoration:line-through;color:#A3A5AA}
 .row.skipped .chk,.row.skipped .tag{opacity:.35}
+.mv{flex:none;width:36px;height:32px;border:1px solid #DDDBD4;background:#FFF;color:#45474C;font-size:14px;line-height:1;cursor:pointer;border-radius:8px}
+.mv:disabled{opacity:.3;cursor:default}
 .del{flex:none;width:32px;height:32px;border:0;background:none;color:#8A8D93;font-size:20px;line-height:1;cursor:pointer;border-radius:8px}
 .link{background:none;border:0;padding:0;font:13px Inter,system-ui,sans-serif;color:#5D6168;text-decoration:underline;cursor:pointer;align-self:flex-start;min-height:32px}
 button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offset:2px}
@@ -81,7 +83,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offse
 <div class="status" id="status" role="status" aria-live="polite"></div>
 <div class="weeknav"><button class="navbtn" id="prev" type="button" aria-label="Previous week">‹</button><span id="weeklabel"></span><button class="navbtn" id="next" type="button" aria-label="Next week">›</button></div>
 <nav class="days" id="days" aria-label="Days"></nav>
-<section class="card"><div class="head"><h2 id="daytitle"></h2><span class="count" id="daycount"></span></div><div id="items"></div>
+<section class="card"><div class="head"><h2 id="daytitle"></h2><span class="count" id="daycount"></span></div><button class="link" id="reorder" type="button" hidden>Reorder</button><div id="items"></div>
 <button class="add" id="addbtn" type="button"><span aria-hidden="true">+</span>Add a to-do</button>
 <form class="addform" id="addform" hidden>
 <label for="addtext" class="count">New to-do</label>
@@ -96,7 +98,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #2F6FEB;outline-offse
 <button class="link" id="preview" type="button">Preview the day-complete rewards</button>
 </div>
 </main>
-<script src="dash.js?v=1223a"></script>
+<script src="dash.js?v=0102a"></script>
 <script src="rewards.js?v=1216b"></script>
 <script>
 {
@@ -107,7 +109,7 @@ const CHECK = (n) => '<svg width="' + n + '" height="' + n + '" viewBox="0 0 24 
 const $ = (id) => document.getElementById(id);
 const E = Dash.esc;
 let data = null, sha = null, today = null, sel = null;
-const pending = {}; const edits = []; let saving = false;
+const pending = {}; const edits = []; let saving = false; let reordering = false;
 
 const getKey = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
 const setKey = (v) => { try { v ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch (e) {} };
@@ -174,14 +176,15 @@ function toggle(k) {
   if (now && !before && dayDone(sel) && window.Rewards) setTimeout(() => Rewards.next(), 250);
 }
 
-function row(t, s, k, isKid, canSkip) {
+function row(t, s, k, isKid, canSkip, mv) {
   const on = !!data.done[k]; const sk = !!(canSkip && data.skip && data.skip[k]);
   const tk = t.habit || t.project; const tag = tk && (data.tags || {})[tk];
   return '<div class="' + (isKid ? 'kid' : 'row') + (sk ? ' skipped' : '') + '"><button class="chk" type="button" data-k="' + E(k) + '"' + (sk ? ' disabled' : '') + ' aria-pressed="' + on + '" aria-label="' + (on ? 'Mark not done: ' : 'Mark done: ') + E(t.text) + '">' + (on ? CHECK(isKid ? 11 : 14) : '') + '</button>' +
     '<span class="txt' + (on ? ' on' : '') + '">' + E(t.text) + '</span>' +
     (t.pipeline && t.dueLabel && !on ? '<span class="due' + (t.urgent || t.late ? ' urgent' : '') + '">' + E(t.late ? 'Was ' + t.dueLabel.replace(/^by /i, 'due ') : t.dueLabel) + '</span>' : '') +
-    (canSkip && !on ? '<button class="skip" type="button" data-skip="' + E(k) + '" aria-label="' + (sk ? 'Bring back: ' : 'Skip today: ') + E(t.text) + '">' + (sk ? 'Undo' : 'Skip') + '</button>' : '') +
-    (t.added && !isKid ? '<button class="del" type="button" data-del="' + E(t.id) + '" aria-label="Delete: ' + E(t.text) + '">\u00d7</button>' : '') +
+    (mv ? '<button class="mv" type="button" data-mv="' + E(t.id) + '" data-dir="-1"' + (mv.first ? ' disabled' : '') + ' aria-label="Move up: ' + E(t.text) + '">\u25B2</button><button class="mv" type="button" data-mv="' + E(t.id) + '" data-dir="1"' + (mv.last ? ' disabled' : '') + ' aria-label="Move down: ' + E(t.text) + '">\u25BC</button>' : '') +
+    (canSkip && !on && !mv ? '<button class="skip" type="button" data-skip="' + E(k) + '" aria-label="' + (sk ? 'Bring back: ' : 'Skip today: ') + E(t.text) + '">' + (sk ? 'Undo' : 'Skip') + '</button>' : '') +
+    (t.added && !isKid && !mv ? '<button class="del" type="button" data-del="' + E(t.id) + '" aria-label="Delete: ' + E(t.text) + '">\u00d7</button>' : '') +
     (tag && !isKid ? '<span class="tag" style="background:' + tag[1] + ';color:' + tag[2] + '">' + E(tag[0] + (t.adds ? ' +' + t.adds : '')) + '</span>' : '') + '</div>';
 }
 function render() {
@@ -196,8 +199,14 @@ function render() {
   const ts = Dash.tasksFor(data, sel);
   $('daytitle').textContent = Dash.longDate(sel) + (sel === today ? ' (today)' : '');
   const act = Dash.activeTasks(data, sel);
+  // Only the day's own to-dos move (not sermon prep or pipeline items), and only today or later.
+  const base = (data.days && data.days[sel]) || (data.template && data.template[Dash.DOW[Dash.dow(sel)]]) || [];
+  const mlist = base.map((t, i) => t.id || ('t' + i)); const movable = new Set(mlist);
+  const canMove = sel >= today && mlist.length > 1;
+  if (!canMove) reordering = false;
+  $('reorder').hidden = !canMove; $('reorder').textContent = reordering ? 'Done reordering' : 'Reorder';
   $('daycount').textContent = act.filter((t) => Dash.taskDone(data, sel, t)).length + ' of ' + act.length + ' done' + (ts.length > act.length ? ', ' + (ts.length - act.length) + ' skipped' : '');
-  $('items').innerHTML = ts.length ? ts.map((t) => row(t, sel, Dash.keyFor(sel, t), false, true) + (t.kids || []).map((kd) => row(kd, sel, Dash.doneKey(sel, kd.id), true)).join('')).join('') : '<p class="note" style="padding:0 4px">Nothing planned.</p>';
+  $('items').innerHTML = ts.length ? ts.map((t) => row(t, sel, Dash.keyFor(sel, t), false, true, reordering && movable.has(t.id) ? { first: t.id === mlist[0], last: t.id === mlist[mlist.length - 1] } : null) + (t.kids || []).map((kd) => row(kd, sel, Dash.doneKey(sel, kd.id), true)).join('')).join('') : '<p class="note" style="padding:0 4px">Nothing planned.</p>';
   const mk = Dash.monthKey(sel); const goals = ((data.months || {})[mk] || {}).goals || [];
   $('goaltitle').textContent = Dash.monthName(mk) + ' goals';
   $('goalcount').textContent = goals.filter((g) => data.done[mk + ':' + g.id]).length + ' of ' + goals.length + ' done';
@@ -210,10 +219,12 @@ document.addEventListener('click', (ev) => {
   const c = ev.target.closest('.chk'); if (c) return toggle(c.dataset.k);
   const x = ev.target.closest('.del'); if (x) return delTask(x.dataset.del);
   const sb = ev.target.closest('.skip'); if (sb) return skipTask(sb.dataset.skip);
-  const d = ev.target.closest('.day'); if (d) { sel = d.dataset.day; return render(); }
+  const mb = ev.target.closest('.mv'); if (mb) return edit({ op: 'move', day: sel, id: mb.dataset.mv, dir: Number(mb.dataset.dir) });
+  const d = ev.target.closest('.day'); if (d) { sel = d.dataset.day; reordering = false; return render(); }
 });
 $('prev').onclick = () => { sel = Dash.addDays(sel, -7); render(); };
 $('next').onclick = () => { sel = Dash.addDays(sel, 7); render(); };
+$('reorder').onclick = () => { reordering = !reordering; render(); };
 $('forget').onclick = () => { setKey(null); location.reload(); };
 let previewN = 0;
 $('preview').onclick = () => { const r = Rewards.play(previewN); status('Reward ' + (previewN + 1) + ' of ' + Rewards.list.length + ': ' + r.name + '. Tap the link again for the next one.'); previewN = (previewN + 1) % Rewards.list.length; };
