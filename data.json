@@ -1894,14 +1894,14 @@
   ],
   "2027-01-02": [
    {
-    "id": "journal",
-    "text": "Journal",
-    "habit": "journal"
-   },
-   {
     "id": "umyekf939",
     "text": "Take down village",
     "added": true
+   },
+   {
+    "id": "journal",
+    "text": "Journal",
+    "habit": "journal"
    },
    {
     "id": "affirm",
