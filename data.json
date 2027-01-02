@@ -1924,16 +1924,16 @@
     "added": true
    },
    {
-    "id": "suppam",
-    "text": "Supplements AM",
-    "habit": "supps",
-    "half": "am"
-   },
-   {
     "id": "supppm",
     "text": "Supplements PM",
     "habit": "supps",
     "half": "pm"
+   },
+   {
+    "id": "suppam",
+    "text": "Supplements AM",
+    "habit": "supps",
+    "half": "am"
    },
    {
     "id": "umyehxsrs",
